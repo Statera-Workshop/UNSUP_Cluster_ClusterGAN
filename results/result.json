@@ -1,0 +1,17 @@
+{
+ "name": "unsb_clustergan",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "NMI",
+ "value": 0.3144,
+ "chance": 0.028,
+ "first10_loss": 0.58675,
+ "last10_loss": 0.04379,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:40",
+ "notes": "ClusterGAN (Mukherjee et al. 2019): z = [z_n (30-d, sigma 0.1), one-hot c (36)], DCGAN generator / discriminator (non-saturating), encoder E(x) -> (z_n, c) with 10 ||z_n - z^_n||^2 + CE(c, c^); clusters = argmax of E's c. Logged loss = the encoder / generator inversion loss; ACC 0.237, 36 clusters used, 4000 steps; seed 777"
+}
